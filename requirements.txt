@@ -1,0 +1,7 @@
+openai
+python-dotenv
+rich
+playwright
+pyautogui
+pyperclip
+ddgs
